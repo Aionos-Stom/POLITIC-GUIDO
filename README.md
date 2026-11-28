@@ -9,7 +9,8 @@ Plataforma de gestión territorial para organizar equipos, registrar simpatizant
 - Inicio de sesión con usuario o correo y recuperación de contraseña mediante la integración de Supabase.
 - Solicitud de acceso organizada por información personal, equipo y territorio, y contraseña. Todas las solicitudes requieren aprobación de un administrador.
 - Administración de perfiles y asignación de equipos, consulta con filtros, exportaciones y auditoría.
-- Planeta de bienvenida y mapa territorial con detalle de zonas y sectores. El mapa privado requiere el backend protegido y respeta el alcance autorizado de cada cuenta.
+- Dashboard con conteos por género, evolución de registros, rankings de provincias y registradores, y filtros por periodo, provincia y género. El registro, la edición, la consulta y el Excel incluyen género; la migración de la base se conserva en las fuentes locales.
+- Mapa digital interactivo de la República Dominicana en la bienvenida, con las 31 provincias y el Distrito Nacional, selección y animación. El mapa territorial privado incluye zonas y sectores; requiere el backend protegido y respeta el alcance autorizado de cada cuenta.
 - Diseño adaptable a móviles, tabletas y pantallas grandes, navegación por teclado y tema oscuro.
 
 El primer administrador se crea manualmente en la base de datos. Las cuentas de demostración locales no sirven para acceder a producción.
@@ -21,6 +22,8 @@ Esta rama contiene los archivos estáticos que necesita GitHub Pages: `index.htm
 El JavaScript y el CSS se entregan agrupados y compactados, sin mapas de código fuente. El navegador necesita recibir el HTML, el CSS y el JavaScript para ejecutar la web y permite inspeccionarlos.
 
 La base de datos y las funciones de Supabase se despliegan por separado; publicar esta web no las crea ni las modifica. Las claves privadas y los secretos del servidor no forman parte de estos archivos.
+
+La captura de género requiere la migración `202611280001_voter_gender.sql`, conservada en las fuentes locales. Mientras la columna no esté disponible, la web deshabilita ese campo y permite seguir guardando los demás datos. Los registros anteriores se cuentan como «Sin especificar».
 
 ## Trabajo local
 
