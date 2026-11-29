@@ -5,6 +5,7 @@
 !/README.md
 !/index.html
 !/manifest.json
+!/deployment.json
 !/sw.js
 !/assets/
 /assets/*
