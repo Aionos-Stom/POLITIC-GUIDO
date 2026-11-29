@@ -16,6 +16,7 @@
 /assets/data/*
 !/assets/data/mundo.json
 !/assets/data/provincias.json
+!/assets/data/territorios.json
 !/assets/fonts/
 /assets/fonts/*
 !/assets/fonts/manrope-variable.ttf
