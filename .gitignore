@@ -12,6 +12,9 @@
 !/assets/app.*.js
 !/assets/app.*.css
 !/assets/NOTICE.txt
+!/assets/brands/
+/assets/brands/*
+!/assets/brands/verificate-prm.png
 !/assets/data/
 /assets/data/*
 !/assets/data/mundo.json

@@ -3,3 +3,4 @@ Geografía mundial: Natural Earth, dominio público. https://www.naturalearthdat
 Provincias: geoBoundaries gbOpen DOM ADM1, fuente Natural Earth, dominio público según metadatos. https://www.geoboundaries.org/api/current/gbOpen/DOM/ADM1/
 Los centroides provinciales son referencias aproximadas.
 Cartografía municipal y provincial: ONE; GeoDOM / Adatar. https://geodom.adatar.do/sf/ Geometrías simplificadas y reproyectadas para SVG; ver assets/data/territorios.json.
+Logo de Verifícate: Partido Revolucionario Moderno. https://verificate.prm.do/assets/logo-verificate-InuqRMC3.png (consultado el 29 de noviembre de 2026).
